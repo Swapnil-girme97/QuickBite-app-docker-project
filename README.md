@@ -7,12 +7,9 @@ A complete, beginner-friendly food ordering web application. Built with a clean,
 ## 📊 Architecture Diagram & Application Flow
 
 This visual diagram explains the flow of the application. It maps out how the user interacts with the Frontend, which communicates with the Node.js API to perform actions against the MongoDB database.
-/*
-<img width="1341" height="717" alt="Screenshot 2026-04-02 at 1 56 32 AM" src="https://github.com/user-attachments/assets/05abb716-9ee0-44c8-aae7-295254d9f6c2" />
 
-*/
+<img width="1341" height="717" alt="Screenshot 2026-04-02 at 1 56 32 AM" src="https://github.com/user-attachments/assets/workflow.png" />
 
-<img src="assets/workflow.png" alt="Docker Static Website Workflow" width="900">
 
 ---
 
