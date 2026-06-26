@@ -8,9 +8,9 @@ A complete, beginner-friendly food ordering web application. Built with a clean,
 
 This visual diagram explains the flow of the application. It maps out how the user interacts with the Frontend, which communicates with the Node.js API to perform actions against the MongoDB database.
 
-<img width="1341" height="717" alt="Screenshot 2026-04-02 at 1 56 32 AM" src="D:\Portfolio-project\quickbite\frontend\assets\workflow.png" />
-
-
+<img src="frontend/assets/workflow.png"
+     alt="Application Workflow"
+     width="900">
 ---
 
 ## 🛠 Prerequisites
